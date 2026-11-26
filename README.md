@@ -22,10 +22,6 @@ Instead of using a single prediction process, the system divides the workflow in
 The **Orchestrator Agent** coordinates the complete workflow and manages communication between the agents.
 
 ---
-
-
-
-
 ## 🎯 Objectives
 
 The main objectives of this project are:
