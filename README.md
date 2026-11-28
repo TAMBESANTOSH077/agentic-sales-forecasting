@@ -5,7 +5,6 @@ An AI-powered sales forecasting system that uses a **multi-agent architecture** 
 The system combines **FastAPI, React, Machine Learning, and Agentic AI** into an end-to-end application.
 
 ---
-
 ## 📌 Project Overview
 
 The Agentic AI Sales Forecasting System automates the sales forecasting workflow using multiple specialized AI agents.
