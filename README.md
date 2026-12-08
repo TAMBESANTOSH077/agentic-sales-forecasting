@@ -3,9 +3,6 @@
 An AI-powered sales forecasting system that uses a **multi-agent architecture** to analyze historical sales data, generate future sales predictions, verify prediction quality, and produce business insights.
 
 The system combines **FastAPI, React, Machine Learning, and Agentic AI** into an end-to-end application.
-
-
-
 ---
 ## 📌 Project Overview
 
